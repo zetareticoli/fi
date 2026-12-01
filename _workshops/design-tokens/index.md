@@ -15,19 +15,21 @@ workshop_nav:
     url: "#details"
   - label: "FAQ"
     url: "#faq"
-promo:
-  label: "Black Friday −40%"
-  label_short: "BF −40%"
-  until: "fino al 30 novembre"
-  deadline: "2026-11-30T23:59:00"
-  cta: "Riserva il tuo posto"
-  cta_short: "Prenota"
-  url: "https://book.stripe.com/6oU5kC6Th5fY23w76Xcs804?prefilled_promo_code=BLACK40"
-  plausible_event: "Promo+Banner"
+# Promo banner (optional): uncomment and fill in to show the bar above the header.
+# It hides itself once `deadline` has passed. To also show a struck-through price,
+# set `offer.price` to the discounted price and `offer.price_full` to the full one.
+# promo:
+#   label: "Black Friday −40%"        # badge, desktop
+#   label_short: "BF −40%"            # badge, mobile
+#   until: "fino al 30 novembre"      # desktop only
+#   deadline: "2026-11-30T23:59:00"   # countdown target
+#   cta: "Riserva il tuo posto"
+#   cta_short: "Prenota"              # mobile
+#   url: "#booking"
+#   plausible_event: "Promo+Banner"
 offer:
-  price: "€299"
-  price_full: "€499"
-  url: "https://book.stripe.com/6oU5kC6Th5fY23w76Xcs804?prefilled_promo_code=BLACK40"
+  price: "€499"
+  url: "https://book.stripe.com/6oU5kC6Th5fY23w76Xcs804"
   cta: "Riserva il tuo posto"
   plausible_event: "Buy+Workshop"
   sessions:
@@ -35,8 +37,6 @@ offer:
     - "marzo 2027 (giorni da definire)"
     - "aprile 2027 (giorni da definire)"
   session_time: "09:00–13:00"
-  deadline: "2026-11-30T23:59:00"
-  note: 'Black Friday: sconto del 40% fino a <strong class="font-medium text-foreground">lunedì 30 novembre 2026</strong>, applicato automaticamente al checkout.'
   checkout_note: "Ti scriverò appena le date saranno confermate, per scegliere quella che preferisci."
 ---
 
@@ -430,7 +430,7 @@ offer:
       <h2 class="font-heading text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-5xl">Riserva il tuo posto</h2>
       <p class="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">Il tuo acquisto è valido per tutte le date disponibili.</p>
     </div>
-    {% include payment-link.html wide=true note=true cta_colors="bg-promo-accent text-promo" %}
+    {% include payment-link.html wide=true cta_colors="bg-promo-accent text-promo" %}
   </div>
 </section>
 
@@ -935,7 +935,7 @@ offer:
     <h2 class="font-heading text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-5xl mb-3">Crea design tokens efficaci</h2>
     <p class="mx-auto max-w-2xl text-lg lg:text-xl text-muted-foreground leading-relaxed mb-8">Riserva il tuo posto in una delle date disponibili.</p>
     <div class="mb-8">
-      {% include payment-link.html bg="bg-background" wide=true note=true cta_colors="bg-promo-accent text-promo" %}
+      {% include payment-link.html bg="bg-background" wide=true cta_colors="bg-promo-accent text-promo" %}
     </div>
     <div class="hairline mb-8"></div>
     <p class="mb-2 text-sm text-muted-foreground">Hai dubbi o altre domande?</p>
