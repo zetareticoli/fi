@@ -15,6 +15,18 @@ workshop_nav:
     url: "#details"
   - label: "FAQ"
     url: "#faq"
+# Promo banner (optional): uncomment and fill in to show the bar above the header.
+# It hides itself once `deadline` has passed. To also show a struck-through price,
+# set `offer.price` to the discounted price and `offer.price_full` to the full one.
+# promo:
+#   label: "Black Friday −40%"        # badge, desktop
+#   label_short: "BF −40%"            # badge, mobile
+#   until: "fino al 30 novembre"      # desktop only
+#   deadline: "2026-11-30T23:59:00"   # countdown target
+#   cta: "Riserva il tuo posto"
+#   cta_short: "Prenota"              # mobile
+#   url: "#booking"
+#   plausible_event: "Promo+Banner"
 offer:
   price: "€499"
   url: "https://book.stripe.com/6oU5kC6Th5fY23w76Xcs804"
