@@ -36,7 +36,10 @@ offer:
   url: "https://book.stripe.com/8x2cN41yX23MfUm1MDcs803"
   cta: "Riserva il tuo posto"
   plausible_event: "Buy+Workshop"
-  dates_note: "Date da definire a febbraio/marzo 2027"
+  sessions:
+    - "febbraio 2027 (giorni da definire)"
+    - "marzo 2027 (giorni da definire)"
+    - "aprile 2027 (giorni da definire)"
   session_time: "09:30–13:30"
   checkout_note: "Ti scriverò appena le date saranno confermate, per scegliere quella che preferisci."
 ---
