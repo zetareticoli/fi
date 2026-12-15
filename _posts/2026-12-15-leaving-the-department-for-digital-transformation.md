@@ -18,7 +18,7 @@ I joined in 2022 as a Design System and Product Designer and am now leaving with
 
 ## The problem we were working on
 
-Italy has 10,000+ public services (municipalities, schools, local health authorities, civic museums etc). For years each of them had its own website, its own suppliers and its own idea of what a button should look like.
+Italy has thousands of public bodies (municipalities, schools, local health authorities, civic museums etc). For years each of them had its own website, its own suppliers and its own idea of what a button should look like.
 
 Our job was to replace that fragmentation with a reusable ecosystem of resources to deliver a single, coherent experience to the citizen.
 
