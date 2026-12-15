@@ -67,6 +67,11 @@ I also watched the organisation mature: from one-off solutions to a shared desig
 
 None of this happens alone. I had the chance to work with brilliant designers, developers, accessibility experts, content designers and project managers, both inside the Department and on the supplier side. People who care about public services more than most people care about anything.
 
+<figure>
+<img src="/img/posts/dtd-offsite-2023.webp" alt="The Department for Digital Transformation team posing on hay bales in a vineyard on a sunny day" width="1600" height="1200" loading="lazy" decoding="async">
+<figcaption>Part of the team at the Department's offsite in 2023.</figcaption>
+</figure>
+
 Thank you. I learned something from each of you, and I genuinely hope this is a "see you soon" and not a goodbye. I'd love to keep building things together.
 
 ---
