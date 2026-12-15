@@ -51,6 +51,11 @@ Two moments I'll remember:
 - **ADI Design Excellence Lazio 2024** for UI Kit Italia and the website template for local health authorities.
 - **An Honourable Mention at the Compasso d'Oro** for the ASL website template.
 
+<figure>
+<img src="/img/posts/adi-design-excellence-lazio-2024.webp" alt="Four members of the team holding the ADI Design Excellence Lazio award in front of a screen showing the selected projects" width="1600" height="1200" loading="lazy" decoding="async">
+<figcaption>Collecting the ADI Design Excellence Lazio 2024 award with the team.</figcaption>
+</figure>
+
 Seeing public-sector design recognised by the design community, next to products and objects, meant a lot. It's proof that "government website" doesn't have to mean "bad website".
 
 ---
