@@ -67,8 +67,6 @@ I also watched the organisation mature: from one-off solutions to a shared desig
 
 None of this happens alone. I had the chance to work with brilliant designers, developers, accessibility experts, content designers and project managers, both inside the Department and on the supplier side. People who care about public services more than most people care about anything.
 
-[Names and a line for each person you want to thank]
-
 Thank you. I learned something from each of you, and I genuinely hope this is a "see you soon" and not a goodbye. I'd love to keep building things together.
 
 ---
